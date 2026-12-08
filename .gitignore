@@ -1,0 +1,21 @@
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Environment variables
+.env
+*.env
+key.env
+
+# React / Node
+node_modules/
+dist/
+
+# Editor
+.vscode/
+
+# Generated files
+*.log
